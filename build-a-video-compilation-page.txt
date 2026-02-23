@@ -1,0 +1,48 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+<main>
+    <h1>The Wildest Cats</h1>
+    <p>The Wildest Cats İn The World Let's We Look Out</p>
+
+    <section>
+        <h2>Tiger</h2>
+        <p>The Strongest</p> <iframe src="https://www.youtube.com/embed/NWzJMfuZvyw?si=0P2BMZyjwp6EYC47" title="The strongest"
+    width="560"
+    height="315">
+    </iframe> 
+    </section>
+
+
+
+<section>
+<h2>Lion the king</h2>
+    <p>The King of the savannah</p><iframe src="https://www.youtube.com/embed/uFIEIFLJtSQ?si=lxJ4J_LKFuLWZQ3" title="The king lion"
+    width="560"
+    height="315">
+    </iframe>
+    </section>
+
+        
+         <section>
+         <h2>Leopard</h2>
+        <p>The Coolest</p> <iframe src="https://www.youtube.com/embed/vPv2lFYP35Y?si=M0XrXCaJH3Z3As4V" title="Leopard documentary"
+    width="560"
+    height="315">
+        </iframe>
+    </section>
+
+        </body>
+
+</html>
+
+** end of index.html **
+
